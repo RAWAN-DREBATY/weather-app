@@ -1,0 +1,17 @@
+{
+  "min": "الصغرى",
+  "max": "الكبرى",
+  "description": {
+    "clear sky": "سماء صافية",
+    "few clouds": "غيوم قليلة",
+    "scattered clouds": "غيوم متناثرة",
+    "broken clouds": "غيوم متكسرة",
+    "shower rain": "أمطار غزيرة",
+    "rain": "مطر",
+    "thunderstorm": "عاصفة رعدية",
+    "snow": "ثلج",
+    "mist": "ضباب"
+  },
+  "Riyadh": "الرياض",
+  "Jeddah": "جدة"
+}
